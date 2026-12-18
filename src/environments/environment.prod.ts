@@ -1,4 +1,4 @@
 export const environment = {
   production: true,
-  apiUrl: 'https://essencial.ddns.net/api'
+  apiUrl: 'https://software3-backend.onrender.com'
 };

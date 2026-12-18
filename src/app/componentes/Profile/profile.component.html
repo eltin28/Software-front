@@ -1,0 +1,22 @@
+<div class="profile-container">
+  <h2>Mi Perfil</h2>
+
+  <div class="profile-info">
+    <label>Cédula:</label>
+    <input [(ngModel)]="userData.cedula" />
+
+    <label>Teléfono:</label>
+    <input [(ngModel)]="userData.telefono" />
+
+    <label>Nombre:</label>
+    <input [(ngModel)]="userData.nombre"  />
+
+    <label>Contraseña :</label>
+    <input type="password" [(ngModel)]="nuevaContrasenia" placeholder="" />
+  </div>
+
+  <div class="profile-buttons">
+    <button (click)="guardarCambios()">Guardar Cambios</button>
+    <button class="danger" (click)="confirmarInactivarCuenta()">Inactivar Cuenta</button>
+  </div>
+</div>
